@@ -1,10 +1,10 @@
-function Producto({ producto }) {
+function Producto({ producto, onagregar }) {
   return (
     <article>
       <h2>{producto.nombre}</h2>
-      <p>Precio: ${producto.precio.toFixed(3)}</p>
+      <p>Precio: ${producto.precio}</p>
 
-      <button type="button" onClick={() => alert(`Agregado al carrito: ${producto.nombre}`)}>Agregar al carrito</button>
+      <button type="button" onClick={() => onagregar(producto)}>Agregar al carrito</button>
     </article>
   );
 }
