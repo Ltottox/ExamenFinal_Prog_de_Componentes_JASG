@@ -1,6 +1,7 @@
 import { Component } from "react";
 import Producto from "./Producto.jsx";
 
+
 class Tienda extends Component {
     constructor(props) {
         super(props);
