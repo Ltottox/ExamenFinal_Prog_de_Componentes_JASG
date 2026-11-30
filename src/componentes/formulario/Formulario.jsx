@@ -47,12 +47,15 @@ class Formulario extends Component {
 
     render() {
         return (
-           <div className="formulario">
-            <h1>Formulario de contacto</h1>     
+        <div className="container py-4" >  
+           <div className="formulario card shadow p-4" mx-auto>
+            <h2 className="card-title">Formulario de contacto</h2>     
+
             <form noValidate onSubmit={this.handleSubmit}> 
-                <div>
-                    <label htmlFor="nombre">Nombre:</label>
+                <div className="mb-3" >
+                    <label className="form-label" htmlFor="nombre">Nombre:</label>
                     <input
+                        className="form-control"
                         type="text"
                         id="nombre"
                         name="nombre"
@@ -62,9 +65,10 @@ class Formulario extends Component {
                     />
                     {this.validator.message('nombre', this.state.nombre, 'required|alpha_space')}
                 </div>
-                <div>
-                    <label htmlFor="email">Email:</label>
+                <div className="mb-3">
+                    <label className="form-label" htmlFor="email">Email:</label>
                     <input
+                        className="form-control"
                         type="email"
                         id="email"
                         name="email"
@@ -73,8 +77,9 @@ class Formulario extends Component {
                     />
                     {this.validator.message('email', this.state.email, 'required|email')}
                 </div>
-                <button type="submit">Enviar</button>
+                <button type="submit" className="btn btn-primary">Enviar</button>
             </form>
+              </div>
               </div>
         );
     }   
