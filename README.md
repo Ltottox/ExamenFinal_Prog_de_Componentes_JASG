@@ -1,3 +1,40 @@
+
+# Tienda React JASG
+
+Proyecto académico desarrollado para el examen final de Programación de Componentes React.
+
+## Ejercicio 1: Tienda y carrito
+
+La tienda muestra productos con componentes padre e hijo. El padre recorre la lista con `map()` y envía los datos y una función callback mediante `props`. El carrito se actualiza con `this.setState`.
+
+## Ejercicio 2: Formulario y Firestore
+
+El formulario de contacto solicita nombre y correo. `simple-react-validator` valida los datos y, al enviar el formulario, se guardan en la colección `contactos` de Firestore.
+
+## Ejercicio 3: Bootstrap, Firebase y Android
+
+Se aplicaron estilos de Bootstrap y se implementó registro e inicio de sesión con Firebase Authentication. La aplicación web se empaquetó con Cordova para Android. El APK release fue firmado y probado en un teléfono.
+
+**Firebase Storage quedó pendiente de implementación.**
+
+## Tecnologías
+
+- React y Vite
+- Bootstrap
+- Firebase Authentication y Cloud Firestore
+- Cordova y Android
+
+## Ejecutar la página localmente
+
+```bash
+npm install
+npm run dev
+
+
+
+
+
+---------------------------------------------------------------------------------------------------------------------------------------
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
